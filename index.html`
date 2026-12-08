@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research Paper Details</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+.top {
+    background: #202020;
+    color: white;
+    padding: 18px 7%;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.nav {
+    background: #333;
+    color: white;
+    padding: 12px 7%;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1120px;
+    margin: 25px auto;
+    padding: 0 18px;
+}
+
+.breadcrumb {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.paper-meta {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 16px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    align-items: center;
+    font-size: 14px;
+}
+
+.paper-meta span {
+    color: #555;
+}
+
+.download-top {
+    margin-left: auto;
+    background: #2878bd;
+    color: white;
+    padding: 10px 16px;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+h1 {
+    font-size: 27px;
+    line-height: 1.35;
+    margin: 20px 0;
+    color: #222;
+}
+
+.authors {
+    color: #2878bd;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.subject {
+    background: white;
+    padding: 16px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.section {
+    background: white;
+    border: 1px solid #ddd;
+    margin: 18px 0;
+    padding: 20px;
+}
+
+.section h2 {
+    font-size: 21px;
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+
+.section p {
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.article-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.article-table td {
+    padding: 11px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.article-table td:first-child {
+    font-weight: bold;
+    width: 35%;
+    background: #f7f7f7;
+}
+
+.certificate {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 22px;
+    margin: 20px 0;
+}
+
+.certificate h2 {
+    margin-top: 0;
+}
+
+.btn {
+    display: inline-block;
+    background: #2878bd;
+    color: white;
+    padding: 11px 18px;
+    margin: 8px 8px 8px 0;
+    border-radius: 3px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 24px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+.note {
+    font-size: 12px;
+    color: #777;
+}
+
+@media(max-width:600px) {
+    h1 {
+        font-size: 22px;
+    }
+
+    .paper-meta {
+        display: block;
+        line-height: 2.2;
+    }
+
+    .download-top {
+        display: inline-block;
+        margin: 10px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="top">
+    Research Paper Details
+</header>
+
+<nav class="nav">
+    Home &nbsp; | &nbsp; Research Papers
+</nav>
+
+<main class="container">
+
+<div class="breadcrumb">
+    Home / Research Papers / Paper Details
+</div>
+
+<div class="paper-meta">
+    <span><b>Paper ID:</b> [ADD OFFICIAL PAPER ID]</span>
+    <span><b>Volume:</b> [ADD VOLUME]</span>
+    <span><b>Issue:</b> [ADD ISSUE]</span>
+
+    <a class="download-top" href="paper.pdf" target="_blank">
+        Download Paper
+    </a>
+</div>
+
+<h1>
+AI Voice Assistant for Elderly People
+</h1>
+
+<div class="authors">
+    Author: [ADD AUTHOR NAME]
+</div>
+
+<div class="subject">
+    <b>Subject Area:</b>
+    [ADD OFFICIAL SUBJECT AREA]
+    <br>
+
+    <b>Area of Research:</b>
+    [ADD OFFICIAL RESEARCH AREA]
+</div>
+
+<section class="section">
+    <h2>Abstract</h2>
+
+    <p>
+    [PASTE THE EXACT ABSTRACT FROM YOUR PUBLISHED PAPER HERE.]
+    </p>
+</section>
+
+<section class="section">
+    <h2>Keywords</h2>
+
+    <p>
+    [ADD OFFICIAL PAPER KEYWORDS]
+    </p>
+</section>
+
+<section class="section">
+    <h2>References</h2>
+
+    <p>
+    [ADD REFERENCES FROM THE PUBLISHED PAPER]
+    </p>
+</section>
+
+<section class="section">
+    <h2>How to Cite This Paper</h2>
+
+    <p><b>IEEE Style:</b></p>
+    <p>[ADD OFFICIAL IEEE CITATION]</p>
+
+    <p><b>APA Style:</b></p>
+    <p>[ADD OFFICIAL APA CITATION]</p>
+
+    <p><b>MLA Style:</b></p>
+    <p>[ADD OFFICIAL MLA CITATION]</p>
+</section>
+
+<section class="section">
+    <h2>Article Information</h2>
+
+    <table class="article-table">
+        <tr>
+            <td>Paper ID</td>
+            <td>[OFFICIAL PAPER ID]</td>
+        </tr>
+        <tr>
+            <td>Subject Area</td>
+            <td>[OFFICIAL SUBJECT AREA]</td>
+        </tr>
+        <tr>
+            <td>Volume</td>
+            <td>[VOLUME]</td>
+        </tr>
+        <tr>
+            <td>Issue</td>
+            <td>[ISSUE]</td>
+        </tr>
+        <tr>
+            <td>Month</td>
+            <td>[MONTH]</td>
+        </tr>
+        <tr>
+            <td>Year</td>
+            <td>[YEAR]</td>
+        </tr>
+        <tr>
+            <td>Pages</td>
+            <td>[PAGE NUMBERS]</td>
+        </tr>
+        <tr>
+            <td>Published</td>
+            <td>[PUBLICATION DATE]</td>
+        </tr>
+        <tr>
+            <td>ISSN</td>
+            <td>2456-8880</td>
+        </tr>
+        <tr>
+            <td>DOI</td>
+            <td>[OFFICIAL DOI]</td>
+        </tr>
+        <tr>
+            <td>Access</td>
+            <td>Open Access (if confirmed)</td>
+        </tr>
+    </table>
+</section>
+
+<section class="section">
+    <h2>Downloads</h2>
+
+    <a class="btn" href="paper.pdf" target="_blank">
+        Full Text PDF
+    </a>
+
+    <a class="btn" href="paper.pdf" target="_blank">
+        Front Page
+    </a>
+
+    <a class="btn" href="paper.pdf" target="_blank">
+        Back Page
+    </a>
+</section>
+
+<section class="certificate">
+    <h2>Certificate of Publication</h2>
+
+    <p>
+    Official publication certificate issued by IRE Journals.
+    </p>
+
+    <a class="btn" href="certificate.pdf" target="_blank">
+        View Certificate
+    </a>
+
+    <a class="btn" href="certificate.pdf" download>
+        Download Certificate
+    </a>
+
+    <p class="note">
+    Certificate link will be active after uploading
+    the original certificate issued by IRE Journals.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Official Publication Link</h2>
+
+    <p>
+    <a href="https://www.irejournals.com/"
+       target="_blank">
+       Visit IRE Journals
+    </a>
+    </p>
+
+    <p>
+    Official Published Paper:
+    [ADD YOUR REAL IRE PAPER URL]
+    </p>
+</section>
+
+</main>
+
+<footer class="footer">
+    Research Paper Information &copy; 2026
+    <br>
+    Personal Author Portfolio Page
+    <br>
+    <span class="note">
+    This page is independently maintained by the author.
+    It is not an official IRE Journals webpage.
+    </span>
+</footer>
+
+</body>
+</html>
